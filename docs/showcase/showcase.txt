@@ -1,0 +1,3 @@
+Eurostat synthetic GDP
+Region           Period            Value
+Example Region   2023              12345
